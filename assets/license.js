@@ -1,0 +1,1 @@
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];const y=$('#yr');if(y)y.textContent=new Date().getFullYear();const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});$$('.rv').forEach(el=>io.observe(el));

@@ -1,0 +1,25 @@
+{
+  "name": "Perfect Icon",
+  "short_name": "Perfect Icon",
+  "description": "Free, private favicon generator: image, text and emoji to ICO and PNG.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "lang": "en",
+  "theme_color": "#FF7A00",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
